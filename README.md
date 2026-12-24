@@ -1,5 +1,7 @@
 # Taskflow
 
+[![CI](https://github.com/dorofeevb1/taskflow/actions/workflows/ci.yml/badge.svg)](https://github.com/dorofeevb1/taskflow/actions/workflows/ci.yml)
+
 Kanban board for managing tasks.
 
 Built with React, TypeScript and Zustand.
@@ -25,6 +27,13 @@ npm run dev
 ```bash
 npm run build
 ```
+
+## Tests
+
+`ash
+npm test   # vitest: store and localStorage persistence
+npm run lint
+`
 
 ## Stack
 
